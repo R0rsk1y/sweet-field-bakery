@@ -1,0 +1,801 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2867
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\margl1440\margr1440\vieww22600\viewh16480\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs36 \cf0 <!doctype html>\
+<html lang="en">\
+<head>\
+  <meta charset="utf-8" />\
+  <meta name="viewport" content="width=device-width, initial-scale=1" />\
+  <meta name="description" content="Fresh baked goods for your local farmers market. Pre-order for pickup." />\
+  <title>Sweet Field Bakery | Farmers Market Baked Goods</title>\
+  <style>\
+    :root\{\
+      --bg:#0b0c10;\
+      --card:#11131a;\
+      --muted:#aeb5c2;\
+      --text:#f2f4f8;\
+      --brand:#ffd27a;\
+      --brand2:#8be9fd;\
+      --border:rgba(255,255,255,.12);\
+      --shadow: 0 12px 30px rgba(0,0,0,.45);\
+      --radius:18px;\
+    \}\
+    *\{box-sizing:border-box\}\
+    body\{\
+      margin:0;\
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";\
+      color:var(--text);\
+      background: radial-gradient(1200px 700px at 10% 0%, rgba(255,210,122,.18), transparent 60%),\
+                  radial-gradient(900px 500px at 90% 10%, rgba(139,233,253,.14), transparent 55%),\
+                  var(--bg);\
+      line-height:1.5;\
+    \}\
+    a\{color:inherit\}\
+    .container\{max-width:1100px;margin:0 auto;padding:0 18px\}\
+    header\{\
+      position:sticky; top:0; z-index:50;\
+      backdrop-filter: blur(10px);\
+      background: rgba(11,12,16,.55);\
+      border-bottom:1px solid var(--border);\
+    \}\
+    .nav\{\
+      display:flex; align-items:center; justify-content:space-between;\
+      padding:14px 0;\
+      gap:14px;\
+    \}\
+    .brand\{\
+      display:flex; align-items:center; gap:10px; text-decoration:none;\
+      font-weight:800; letter-spacing:.2px;\
+    \}\
+    .logo\{\
+      width:34px;height:34px;border-radius:10px;\
+      background: linear-gradient(135deg, var(--brand), var(--brand2));\
+      box-shadow: 0 8px 20px rgba(255,210,122,.15);\
+    \}\
+    .navlinks\{\
+      display:flex; flex-wrap:wrap;\
+      gap:12px;\
+      align-items:center;\
+    \}\
+    .navlinks a\{\
+      text-decoration:none;\
+      padding:8px 10px;\
+      border-radius:12px;\
+      color:var(--muted);\
+      border:1px solid transparent;\
+    \}\
+    .navlinks a:hover\{color:var(--text); border-color:var(--border); background:rgba(255,255,255,.04)\}\
+    .pill\{\
+      padding:10px 12px;\
+      border-radius:999px;\
+      border:1px solid var(--border);\
+      background: rgba(255,255,255,.04);\
+      color:var(--text);\
+      text-decoration:none;\
+      font-weight:700;\
+      white-space:nowrap;\
+    \}\
+    .pill:hover\{border-color:rgba(255,255,255,.22)\}\
+    .hero\{\
+      padding:44px 0 18px;\
+    \}\
+    .hero-grid\{\
+      display:grid;\
+      grid-template-columns: 1.2fr .8fr;\
+      gap:18px;\
+      align-items:stretch;\
+    \}\
+    @media (max-width: 900px)\{\
+      .hero-grid\{grid-template-columns: 1fr\}\
+    \}\
+    .card\{\
+      background: rgba(17,19,26,.78);\
+      border:1px solid var(--border);\
+      border-radius: var(--radius);\
+      box-shadow: var(--shadow);\
+    \}\
+    .hero-card\{padding:22px\}\
+    .kicker\{color:var(--brand); font-weight:800; letter-spacing:.12em; text-transform:uppercase; font-size:12px\}\
+    h1\{margin:.35rem 0 .6rem; font-size: clamp(30px, 4vw, 46px); line-height:1.06\}\
+    .lead\{color:var(--muted); font-size: 16px; max-width: 60ch\}\
+    .cta\{\
+      display:flex; flex-wrap:wrap;\
+      gap:10px;\
+      margin-top:16px;\
+    \}\
+    .btn\{\
+      border:none;\
+      cursor:pointer;\
+      text-decoration:none;\
+      font-weight:800;\
+      padding:12px 14px;\
+      border-radius:14px;\
+      display:inline-flex;\
+      align-items:center;\
+      gap:10px;\
+    \}\
+    .btn-primary\{\
+      color:#10131a;\
+      background: linear-gradient(135deg, var(--brand), #ffe3aa);\
+      box-shadow: 0 16px 28px rgba(255,210,122,.16);\
+    \}\
+    .btn-secondary\{\
+      color:var(--text);\
+      background: rgba(255,255,255,.04);\
+      border:1px solid var(--border);\
+    \}\
+    .btn-secondary:hover\{border-color:rgba(255,255,255,.22)\}\
+    .hero-side\{padding:18px\}\
+    .meta\{\
+      display:grid;\
+      gap:12px;\
+      margin-top:10px;\
+    \}\
+    .meta-item\{\
+      padding:14px;\
+      border-radius:14px;\
+      border:1px solid var(--border);\
+      background: rgba(255,255,255,.03);\
+    \}\
+    .meta-item strong\{display:block; margin-bottom:4px\}\
+    .meta-item span\{color:var(--muted)\}\
+    .section\{\
+      padding:22px 0;\
+    \}\
+    .section h2\{margin:0 0 10px; font-size: 22px\}\
+    .muted\{color:var(--muted)\}\
+    .grid\{\
+      display:grid;\
+      grid-template-columns: 1.1fr .9fr;\
+      gap:18px;\
+      align-items:start;\
+    \}\
+    @media (max-width: 900px)\{\
+      .grid\{grid-template-columns: 1fr\}\
+    \}\
+    .menu-card\{padding:18px\}\
+    .filters\{\
+      display:flex; flex-wrap:wrap; gap:8px;\
+      margin:10px 0 14px;\
+    \}\
+    .chip\{\
+      border:1px solid var(--border);\
+      background: rgba(255,255,255,.03);\
+      color:var(--text);\
+      padding:8px 10px;\
+      border-radius:999px;\
+      cursor:pointer;\
+      font-weight:700;\
+      font-size: 13px;\
+    \}\
+    .chip[aria-pressed="true"]\{\
+      border-color: rgba(255,210,122,.6);\
+      background: rgba(255,210,122,.12);\
+    \}\
+    .product-list\{\
+      display:grid;\
+      grid-template-columns: 1fr 1fr;\
+      gap:12px;\
+    \}\
+    @media (max-width: 640px)\{\
+      .product-list\{grid-template-columns: 1fr\}\
+    \}\
+    .product\{\
+      padding:14px;\
+      border-radius:14px;\
+      border:1px solid var(--border);\
+      background: rgba(255,255,255,.03);\
+      display:flex;\
+      flex-direction:column;\
+      gap:8px;\
+      min-height: 160px;\
+    \}\
+    .product-top\{\
+      display:flex;\
+      justify-content:space-between;\
+      align-items:flex-start;\
+      gap:10px;\
+    \}\
+    .product h3\{margin:0; font-size:16px\}\
+    .tag\{\
+      font-size:12px;\
+      padding:4px 8px;\
+      border-radius:999px;\
+      border:1px solid var(--border);\
+      color:var(--muted);\
+      white-space:nowrap;\
+    \}\
+    .price\{font-weight:900\}\
+    .desc\{color:var(--muted); font-size: 13px; margin:0\}\
+    .product-actions\{\
+      margin-top:auto;\
+      display:flex; align-items:center; justify-content:space-between; gap:10px;\
+    \}\
+    .qty\{\
+      display:flex; align-items:center; gap:8px;\
+      border:1px solid var(--border);\
+      border-radius:12px;\
+      padding:6px 8px;\
+      background: rgba(0,0,0,.18);\
+    \}\
+    .qty button\{\
+      width:28px;height:28px;border-radius:10px;border:1px solid var(--border);\
+      background: rgba(255,255,255,.03);\
+      color:var(--text);\
+      cursor:pointer;\
+      font-weight:900;\
+    \}\
+    .qty input\{\
+      width:42px;\
+      background: transparent;\
+      border:none;\
+      color: var(--text);\
+      text-align:center;\
+      font-weight:800;\
+      outline:none;\
+    \}\
+    .add\{\
+      border:1px solid rgba(255,210,122,.35);\
+      background: rgba(255,210,122,.10);\
+      color: var(--text);\
+      padding:10px 12px;\
+      border-radius:12px;\
+      cursor:pointer;\
+      font-weight:900;\
+      white-space:nowrap;\
+    \}\
+    .add:hover\{border-color: rgba(255,210,122,.6)\}\
+    .order-card\{padding:18px; position:sticky; top:76px\}\
+    @media (max-width: 900px)\{\
+      .order-card\{position:relative; top:auto\}\
+    \}\
+    .order-header\{\
+      display:flex; justify-content:space-between; align-items:center; gap:10px;\
+      margin-bottom:8px;\
+    \}\
+    .order-items\{\
+      display:grid; gap:10px;\
+      margin:12px 0;\
+    \}\
+    .line\{\
+      display:flex; justify-content:space-between; gap:10px;\
+      padding:10px;\
+      border-radius:12px;\
+      border:1px solid var(--border);\
+      background: rgba(255,255,255,.03);\
+    \}\
+    .line small\{color:var(--muted)\}\
+    .totals\{\
+      border-top:1px solid var(--border);\
+      padding-top:12px;\
+      display:grid;\
+      gap:8px;\
+    \}\
+    .totals-row\{\
+      display:flex; justify-content:space-between; gap:10px;\
+      color: var(--muted);\
+    \}\
+    .totals-row strong\{color:var(--text)\}\
+    form\{display:grid; gap:10px; margin-top:12px\}\
+    label\{font-weight:700; font-size: 13px; color:var(--muted)\}\
+    input, select, textarea\{\
+      width:100%;\
+      padding:12px 12px;\
+      border-radius:14px;\
+      border:1px solid var(--border);\
+      background: rgba(0,0,0,.18);\
+      color: var(--text);\
+      outline:none;\
+    \}\
+    textarea\{min-height: 90px; resize: vertical\}\
+    .form-row\{\
+      display:grid;\
+      grid-template-columns: 1fr 1fr;\
+      gap:10px;\
+    \}\
+    @media (max-width: 520px)\{\
+      .form-row\{grid-template-columns: 1fr\}\
+    \}\
+    .note\{\
+      font-size: 12px;\
+      color: var(--muted);\
+      margin:8px 0 0;\
+    \}\
+    .footer\{\
+      padding:24px 0 40px;\
+      border-top: 1px solid var(--border);\
+      margin-top: 14px;\
+      color: var(--muted);\
+      font-size: 13px;\
+    \}\
+    .two-col\{\
+      display:grid;\
+      grid-template-columns: 1fr 1fr;\
+      gap:14px;\
+    \}\
+    @media (max-width: 760px)\{\
+      .two-col\{grid-template-columns: 1fr\}\
+    \}\
+    .faq\{padding:16px\}\
+    details\{\
+      border:1px solid var(--border);\
+      border-radius:14px;\
+      padding:12px 12px;\
+      background: rgba(255,255,255,.03);\
+    \}\
+    details summary\{\
+      cursor:pointer;\
+      font-weight:800;\
+      color: var(--text);\
+    \}\
+    .sr-only\{\
+      position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;\
+    \}\
+  </style>\
+</head>\
+<body>\
+  <header>\
+    <div class="container">\
+      <div class="nav">\
+        <a class="brand" href="#top" aria-label="Sweet Field Bakery">\
+          <span class="logo" aria-hidden="true"></span>\
+          <span>Sweet Field Bakery</span>\
+        </a>\
+        <nav class="navlinks" aria-label="Primary">\
+          <a href="#menu">Menu</a>\
+          <a href="#preorder">Pre-order</a>\
+          <a href="#markets">Markets</a>\
+          <a href="#faq">FAQ</a>\
+          <a class="pill" href="#preorder">Order for pickup</a>\
+        </nav>\
+      </div>\
+    </div>\
+  </header>\
+\
+  <main id="top">\
+    <section class="hero">\
+      <div class="container">\
+        <div class="hero-grid">\
+          <div class="card hero-card">\
+            <div class="kicker">Farmers Market \'95 Small Batch \'95 Made Fresh</div>\
+            <h1>Fresh baked goods, ready when you are.</h1>\
+            <p class="lead">\
+              Pre-order your favorites and pick up at our next market. Seasonal pastries, cookies, and breads made in small batches.\
+            </p>\
+            <div class="cta">\
+              <a class="btn btn-primary" href="#menu">Browse the menu</a>\
+              <a class="btn btn-secondary" href="#markets">See market schedule</a>\
+            </div>\
+            <p class="note">\
+              Allergen note: our kitchen handles wheat, dairy, eggs, and nuts. Ask us about ingredients.\
+            </p>\
+          </div>\
+\
+          <aside class="card hero-side" aria-label="Key details">\
+            <div class="meta">\
+              <div class="meta-item">\
+                <strong>Pickup</strong>\
+                <span>Choose a market date + pickup window in the pre-order form.</span>\
+              </div>\
+              <div class="meta-item">\
+                <strong>Payment</strong>\
+                <span>Pay at pickup (cash/card). Add Square/Stripe later if desired.</span>\
+              </div>\
+              <div class="meta-item">\
+                <strong>Custom orders</strong>\
+                <span>Mini dessert boxes, cookie trays, and seasonal pies by request.</span>\
+              </div>\
+            </div>\
+          </aside>\
+        </div>\
+      </div>\
+    </section>\
+\
+    <section id="menu" class="section">\
+      <div class="container">\
+        <div class="grid">\
+          <div class="card menu-card">\
+            <h2>Menu</h2>\
+            <p class="muted">Select items, set quantities, then add to your pre-order cart.</p>\
+\
+            <div class="filters" role="group" aria-label="Filter menu">\
+              <button class="chip" data-filter="all" aria-pressed="true">All</button>\
+              <button class="chip" data-filter="pastry" aria-pressed="false">Pastries</button>\
+              <button class="chip" data-filter="cookie" aria-pressed="false">Cookies</button>\
+              <button class="chip" data-filter="bread" aria-pressed="false">Breads</button>\
+              <button class="chip" data-filter="seasonal" aria-pressed="false">Seasonal</button>\
+              <button class="chip" data-filter="glutenfree" aria-pressed="false">Gluten-free</button>\
+            </div>\
+\
+            <div id="productList" class="product-list" aria-live="polite"></div>\
+          </div>\
+\
+          <aside id="preorder" class="card order-card" aria-label="Pre-order cart">\
+            <div class="order-header">\
+              <div>\
+                <h2 style="margin:0">Pre-order</h2>\
+                <div class="muted" style="font-size:13px">Pickup at market</div>\
+              </div>\
+              <button id="clearCart" class="btn btn-secondary" style="padding:10px 12px" type="button">Clear</button>\
+            </div>\
+\
+            <div id="orderItems" class="order-items"></div>\
+\
+            <div class="totals" aria-label="Totals">\
+              <div class="totals-row"><span>Subtotal</span><strong id="subtotal">$0.00</strong></div>\
+              <div class="totals-row"><span>Estimated tax</span><strong id="tax">$0.00</strong></div>\
+              <div class="totals-row"><span>Total</span><strong id="total">$0.00</strong></div>\
+              <p class="note">Tax estimate varies by location. Final total confirmed at pickup.</p>\
+            </div>\
+\
+            <form id="orderForm">\
+              <div class="form-row">\
+                <div>\
+                  <label for="pickupDate">Pickup date</label>\
+                  <select id="pickupDate" required>\
+                    <option value="" selected disabled>Select a date</option>\
+                    <option>Saturday Market (Example) \'97 9:00\'961:00</option>\
+                    <option>Sunday Market (Example) \'97 10:00\'962:00</option>\
+                  </select>\
+                </div>\
+                <div>\
+                  <label for="pickupWindow">Pickup window</label>\
+                  <select id="pickupWindow" required>\
+                    <option value="" selected disabled>Select a window</option>\
+                    <option>First hour</option>\
+                    <option>Mid-market</option>\
+                    <option>Last hour</option>\
+                  </select>\
+                </div>\
+              </div>\
+\
+              <div class="form-row">\
+                <div>\
+                  <label for="name">Name</label>\
+                  <input id="name" autocomplete="name" required placeholder="Your name" />\
+                </div>\
+                <div>\
+                  <label for="phone">Phone (for pickup text)</label>\
+                  <input id="phone" autocomplete="tel" required placeholder="(555) 555-5555" />\
+                </div>\
+              </div>\
+\
+              <div>\
+                <label for="notes">Order notes (allergies, substitutions, etc.)</label>\
+                <textarea id="notes" placeholder="Example: no nuts; birthday note; prefer less sweet."></textarea>\
+              </div>\
+\
+              <button class="btn btn-primary" type="submit">Generate pre-order message</button>\
+              <p class="note">\
+                This site will generate a message you can text/email. To accept orders automatically online, connect a form backend or payment link.\
+              </p>\
+            </form>\
+\
+            <div id="generated" style="display:none; margin-top:12px">\
+              <label for="messageOut">Copy/paste this message</label>\
+              <textarea id="messageOut" readonly></textarea>\
+              <div class="cta" style="margin-top:10px">\
+                <button id="copyBtn" class="btn btn-secondary" type="button">Copy</button>\
+                <a id="smsLink" class="btn btn-secondary" href="#" aria-label="Send via SMS">Open SMS</a>\
+                <a id="mailLink" class="btn btn-secondary" href="#" aria-label="Send via Email">Open Email</a>\
+              </div>\
+              <p class="note">Replace the phone/email destinations in the code to route directly to you.</p>\
+            </div>\
+          </aside>\
+        </div>\
+      </div>\
+    </section>\
+\
+    <section id="markets" class="section">\
+      <div class="container">\
+        <div class="card" style="padding:18px">\
+          <h2>Market schedule & location</h2>\
+          <div class="two-col">\
+            <div>\
+              <p class="muted" style="margin-top:0">\
+                Update these details to match your actual farmers market(s). Consider adding a Google Map link.\
+              </p>\
+              <ul>\
+                <li><strong>Saturday Market:</strong> 9:00 AM \'96 1:00 PM (Example)</li>\
+                <li><strong>Sunday Market:</strong> 10:00 AM \'96 2:00 PM (Example)</li>\
+                <li><strong>Booth:</strong> Near the main entrance (Example)</li>\
+              </ul>\
+            </div>\
+            <div>\
+              <p class="muted" style="margin-top:0"><strong>Contact</strong></p>\
+              <ul>\
+                <li><strong>Text:</strong> (555) 555-5555</li>\
+                <li><strong>Email:</strong> hello@sweetfieldbakery.com</li>\
+                <li><strong>Instagram:</strong> @sweetfieldbakery</li>\
+              </ul>\
+              <p class="note">Tip: add QR codes at your booth linking to this page for fast pre-orders next week.</p>\
+            </div>\
+          </div>\
+        </div>\
+      </div>\
+    </section>\
+\
+    <section id="faq" class="section">\
+      <div class="container">\
+        <div class="card faq">\
+          <h2>FAQ</h2>\
+          <div class="two-col">\
+            <details>\
+              <summary>How do pre-orders work?</summary>\
+              <p class="muted">Add items to your cart, choose a market date/window, then generate a message to send us. We\'92ll confirm availability by text/email.</p>\
+            </details>\
+            <details>\
+              <summary>Do you offer gluten-free items?</summary>\
+              <p class="muted">We offer limited gluten-free options. Note: our kitchen is not gluten-free, so cross-contact is possible.</p>\
+            </details>\
+            <details>\
+              <summary>Can I request custom orders?</summary>\
+              <p class="muted">Yes\'97dessert boxes, cookie trays, and seasonal pies. Use the notes field with your date and quantities.</p>\
+            </details>\
+            <details>\
+              <summary>What ingredients/allergens should I know?</summary>\
+              <p class="muted">Common allergens include wheat, dairy, eggs, and nuts. Ask us for specific ingredients per item.</p>\
+            </details>\
+          </div>\
+        </div>\
+      </div>\
+    </section>\
+\
+    <footer class="footer">\
+      <div class="container">\
+        <div style="display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap">\
+          <span>\'a9 <span id="year"></span> Sweet Field Bakery</span>\
+          <span>Made for farmers market pre-orders \'95 Update text/prices to match your inventory</span>\
+        </div>\
+      </div>\
+    </footer>\
+  </main>\
+\
+  <script>\
+    // ====== EDIT THESE TO MATCH YOUR BUSINESS ======\
+    const BUSINESS_NAME = "Sweet Field Bakery";\
+    const ORDER_PHONE_E164 = "+15555555555"; // for SMS link (E.164 format)\
+    const ORDER_EMAIL = "hello@sweetfieldbakery.com"; // for email link\
+    const TAX_RATE_ESTIMATE = 0.00; // set e.g. 0.053 for 5.3% if you want an estimate\
+\
+    // ====== INVENTORY (edit items, prices, tags, and descriptions) ======\
+    const PRODUCTS = [\
+      \{ id:"croissant", name:"Butter Croissant", category:"pastry", price:4.50, tag:"Best-seller", desc:"Flaky, buttery, baked the morning of market." \},\
+      \{ id:"cinnamonroll", name:"Cinnamon Roll", category:"pastry", price:5.00, tag:"Fan favorite", desc:"Soft roll with vanilla glaze." \},\
+      \{ id:"scone", name:"Seasonal Scone", category:"seasonal", price:4.25, tag:"Rotates", desc:"Flavor changes weekly (ask at booth)." \},\
+      \{ id:"chocchip", name:"Chocolate Chip Cookie (2)", category:"cookie", price:4.00, tag:"Classic", desc:"Two large cookies, crisp edges, chewy center." \},\
+      \{ id:"brownie", name:"Fudge Brownie", category:"cookie", price:4.00, tag:"Rich", desc:"Deep chocolate, fudgy texture." \},\
+      \{ id:"banana", name:"Banana Bread (slice)", category:"bread", price:3.75, tag:"Comfort", desc:"Moist slice with warm spice notes." \},\
+      \{ id:"sourdough", name:"Country Sourdough (loaf)", category:"bread", price:9.00, tag:"Limited", desc:"Naturally leavened, crusty exterior." \},\
+      \{ id:"gfbar", name:"GF Oat Bar", category:"glutenfree", price:4.50, tag:"GF option", desc:"Gluten-free oats; kitchen is not GF." \}\
+    ];\
+\
+    // ====== RENDER MENU ======\
+    const productListEl = document.getElementById("productList");\
+    const chips = Array.from(document.querySelectorAll(".chip"));\
+    const cart = new Map(); // id -> qty\
+\
+    function money(n)\{ return n.toLocaleString(undefined,\{style:"currency",currency:"USD"\}); \}\
+\
+    function renderProducts(filter="all")\{\
+      productListEl.innerHTML = "";\
+      const list = PRODUCTS.filter(p => filter === "all" ? true : p.category === filter);\
+\
+      list.forEach(p => \{\
+        const el = document.createElement("div");\
+        el.className = "product";\
+        el.setAttribute("data-category", p.category);\
+\
+        el.innerHTML = `\
+          <div class="product-top">\
+            <div>\
+              <h3>$\{p.name\}</h3>\
+              <div class="muted" style="font-size:13px; margin-top:2px"><span class="price">$\{money(p.price)\}</span></div>\
+            </div>\
+            <span class="tag">$\{p.tag\}</span>\
+          </div>\
+          <p class="desc">$\{p.desc\}</p>\
+          <div class="product-actions">\
+            <div class="qty" aria-label="Quantity selector for $\{p.name\}">\
+              <button type="button" data-action="dec" aria-label="Decrease quantity">\uc0\u8722 </button>\
+              <input inputmode="numeric" pattern="[0-9]*" value="1" aria-label="Quantity" />\
+              <button type="button" data-action="inc" aria-label="Increase quantity">+</button>\
+            </div>\
+            <button class="add" type="button">Add</button>\
+          </div>\
+        `;\
+\
+        const qtyWrap = el.querySelector(".qty");\
+        const qtyInput = el.querySelector("input");\
+        qtyWrap.addEventListener("click", (e) => \{\
+          const btn = e.target.closest("button");\
+          if(!btn) return;\
+          const action = btn.getAttribute("data-action");\
+          let q = parseInt(qtyInput.value || "1", 10);\
+          if(Number.isNaN(q) || q < 1) q = 1;\
+          if(action === "inc") q += 1;\
+          if(action === "dec") q = Math.max(1, q - 1);\
+          qtyInput.value = String(q);\
+        \});\
+\
+        qtyInput.addEventListener("change", () => \{\
+          let q = parseInt(qtyInput.value || "1", 10);\
+          if(Number.isNaN(q) || q < 1) q = 1;\
+          qtyInput.value = String(q);\
+        \});\
+\
+        el.querySelector(".add").addEventListener("click", () => \{\
+          const q = Math.max(1, parseInt(qtyInput.value || "1", 10) || 1);\
+          const prev = cart.get(p.id) || 0;\
+          cart.set(p.id, prev + q);\
+          renderCart();\
+        \});\
+\
+        productListEl.appendChild(el);\
+      \});\
+\
+      if(list.length === 0)\{\
+        productListEl.innerHTML = `<div class="muted">No items in this category right now.</div>`;\
+      \}\
+    \}\
+\
+    // ====== FILTER HANDLING ======\
+    chips.forEach(chip => \{\
+      chip.addEventListener("click", () => \{\
+        chips.forEach(c => c.setAttribute("aria-pressed","false"));\
+        chip.setAttribute("aria-pressed","true");\
+        renderProducts(chip.dataset.filter);\
+      \});\
+    \});\
+\
+    // ====== CART RENDERING ======\
+    const orderItemsEl = document.getElementById("orderItems");\
+    const subtotalEl = document.getElementById("subtotal");\
+    const taxEl = document.getElementById("tax");\
+    const totalEl = document.getElementById("total");\
+    const clearCartBtn = document.getElementById("clearCart");\
+\
+    function getCartLines()\{\
+      const lines = [];\
+      for(const [id, qty] of cart.entries())\{\
+        const p = PRODUCTS.find(x => x.id === id);\
+        if(!p) continue;\
+        lines.push(\{ ...p, qty, lineTotal: qty * p.price \});\
+      \}\
+      return lines.sort((a,b) => a.name.localeCompare(b.name));\
+    \}\
+\
+    function renderCart()\{\
+      const lines = getCartLines();\
+      orderItemsEl.innerHTML = "";\
+\
+      if(lines.length === 0)\{\
+        orderItemsEl.innerHTML = `<div class="muted">Your cart is empty. Add items from the menu.</div>`;\
+      \} else \{\
+        lines.forEach(l => \{\
+          const row = document.createElement("div");\
+          row.className = "line";\
+          row.innerHTML = `\
+            <div>\
+              <div style="font-weight:900">$\{l.name\}</div>\
+              <small>Qty: $\{l.qty\}</small>\
+            </div>\
+            <div style="text-align:right">\
+              <div style="font-weight:900">$\{money(l.lineTotal)\}</div>\
+              <button type="button" data-remove="$\{l.id\}" class="btn btn-secondary" style="padding:8px 10px; margin-top:6px">Remove</button>\
+            </div>\
+          `;\
+          row.querySelector("button").addEventListener("click", () => \{\
+            cart.delete(l.id);\
+            renderCart();\
+          \});\
+          orderItemsEl.appendChild(row);\
+        \});\
+      \}\
+\
+      const subtotal = lines.reduce((s,l) => s + l.lineTotal, 0);\
+      const tax = subtotal * TAX_RATE_ESTIMATE;\
+      const total = subtotal + tax;\
+      subtotalEl.textContent = money(subtotal);\
+      taxEl.textContent = money(tax);\
+      totalEl.textContent = money(total);\
+\
+      // hide generated message if cart changes\
+      document.getElementById("generated").style.display = "none";\
+    \}\
+\
+    clearCartBtn.addEventListener("click", () => \{\
+      cart.clear();\
+      renderCart();\
+    \});\
+\
+    // ====== ORDER MESSAGE GENERATION ======\
+    const form = document.getElementById("orderForm");\
+    const generatedBox = document.getElementById("generated");\
+    const messageOut = document.getElementById("messageOut");\
+    const copyBtn = document.getElementById("copyBtn");\
+    const smsLink = document.getElementById("smsLink");\
+    const mailLink = document.getElementById("mailLink");\
+\
+    function buildMessage(payload)\{\
+      const lines = getCartLines();\
+      const items = lines.map(l => `- $\{l.name\} x$\{l.qty\} ($\{money(l.lineTotal)\})`).join("\\n");\
+      const subtotal = lines.reduce((s,l) => s + l.lineTotal, 0);\
+      const tax = subtotal * TAX_RATE_ESTIMATE;\
+      const total = subtotal + tax;\
+\
+      return [\
+        `Pre-order for $\{BUSINESS_NAME\}`,\
+        ``,\
+        `Pickup: $\{payload.pickupDate\} ($\{payload.pickupWindow\})`,\
+        `Name: $\{payload.name\}`,\
+        `Phone: $\{payload.phone\}`,\
+        ``,\
+        `Items:`,\
+        items || "- (none)",\
+        ``,\
+        `Subtotal: $\{money(subtotal)\}`,\
+        `Estimated tax: $\{money(tax)\}`,\
+        `Estimated total: $\{money(total)\}`,\
+        ``,\
+        payload.notes ? `Notes: $\{payload.notes\}` : `Notes: (none)`,\
+        ``,\
+        `Please confirm availability and final total. Thank you!`\
+      ].join("\\n");\
+    \}\
+\
+    form.addEventListener("submit", (e) => \{\
+      e.preventDefault();\
+\
+      if(getCartLines().length === 0)\{\
+        alert("Please add at least one item to your cart before generating a pre-order message.");\
+        return;\
+      \}\
+\
+      const payload = \{\
+        pickupDate: document.getElementById("pickupDate").value,\
+        pickupWindow: document.getElementById("pickupWindow").value,\
+        name: document.getElementById("name").value.trim(),\
+        phone: document.getElementById("phone").value.trim(),\
+        notes: document.getElementById("notes").value.trim(),\
+      \};\
+\
+      const msg = buildMessage(payload);\
+      messageOut.value = msg;\
+      generatedBox.style.display = "block";\
+\
+      // SMS link (works best on mobile)\
+      const smsBody = encodeURIComponent(msg);\
+      smsLink.href = `sms:$\{ORDER_PHONE_E164\}?&body=$\{smsBody\}`;\
+\
+      // Email link\
+      const mailSubject = encodeURIComponent(`Pre-order pickup: $\{payload.pickupDate\}`);\
+      const mailBody = encodeURIComponent(msg);\
+      mailLink.href = `mailto:$\{ORDER_EMAIL\}?subject=$\{mailSubject\}&body=$\{mailBody\}`;\
+\
+      // scroll into view\
+      generatedBox.scrollIntoView(\{behavior:"smooth", block:"start"\});\
+    \});\
+\
+    copyBtn.addEventListener("click", async () => \{\
+      try\{\
+        await navigator.clipboard.writeText(messageOut.value);\
+        copyBtn.textContent = "Copied";\
+        setTimeout(() => copyBtn.textContent = "Copy", 1200);\
+      \}catch\{\
+        alert("Copy failed. Please select the text and copy manually.");\
+      \}\
+    \});\
+\
+    // ====== INIT ======\
+    document.getElementById("year").textContent = new Date().getFullYear();\
+    renderProducts("all");\
+    renderCart();\
+  </script>\
+</body>\
+</html>\
+}
